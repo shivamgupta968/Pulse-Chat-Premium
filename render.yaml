@@ -1,13 +1,19 @@
-services:
+﻿services:
   - type: web
     name: pulse-chat-api
     runtime: node
     rootDir: server
     buildCommand: npm install
     startCommand: npm start
+    disk:
+      name: pulse-chat-data
+      mountPath: /var/data
+      sizeGB: 1
     envVars:
       - key: NODE_VERSION
         value: 20
+      - key: DATA_DIR
+        value: /var/data
       - key: CLIENT_ORIGIN
         sync: false
       - key: JWT_SECRET
