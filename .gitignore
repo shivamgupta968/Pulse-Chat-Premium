@@ -3,3 +3,7 @@ dist/
 .env
 .DS_Store
 server/data/store.json
+
+# Local backup files
+*.bak
+*.before-pulse-backups
