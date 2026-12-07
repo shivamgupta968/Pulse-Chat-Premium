@@ -7,14 +7,15 @@
     startCommand: npm start
     disk:
       name: pulse-chat-data
-      mountPath: /var/data
+      mountPath: /opt/render/project/src/data
       sizeGB: 1
     envVars:
       - key: NODE_VERSION
         value: 20
       - key: DATA_DIR
-        value: /var/data
+        value: /opt/render/project/src/data
       - key: CLIENT_ORIGIN
         sync: false
       - key: JWT_SECRET
         generateValue: true
+
