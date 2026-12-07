@@ -7,3 +7,6 @@ server/data/store.json
 # Local backup files
 *.bak
 *.before-pulse-backups
+
+# Local Netlify folder
+.netlify
